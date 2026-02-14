@@ -1,0 +1,12 @@
+[
+    {
+        "directory": "C:\\jubjang\\Dev\\DMCopenblas",
+        "command": "copy .\\lib\\libopenblas.dll .\\libopenblas.dll",
+        "file": "libopenblas.dll"
+    },
+    {
+        "directory": "C:\\jubjang\\Dev\\DMCopenblas",
+        "command": "dmc -IC:\\tools\\dm\\stlport\\stlport -IC:\\tools\\dm\\include -I.\\include main.cpp .\\lib\\libopenblas.lib winmm.lib wsock32.lib ws2_32.lib",
+        "file": "main.cpp"
+    }
+]
